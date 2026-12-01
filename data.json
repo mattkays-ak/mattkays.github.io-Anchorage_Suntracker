@@ -1305,5 +1305,21 @@
     "moon_illumination": "77% illuminated",
     "high_tide": "29.0 ft",
     "low_tide": "-0.8 ft"
+  },
+  {
+    "timestamp": "2026-12-01T07:17:56.889157+00:00",
+    "date": "2026-11-30",
+    "high": "19\u00b0",
+    "low": "10\u00b0",
+    "condition": "Overcast",
+    "weather_code": 3,
+    "sunrise": "9:44 AM",
+    "sunset": "3:52 PM",
+    "daylight": "6h 7m",
+    "sun_peak": "6.8\u00b0",
+    "moon_phase": "Waning Gibbous",
+    "moon_illumination": "68% illuminated",
+    "high_tide": "28.7 ft",
+    "low_tide": "0.6 ft"
   }
 ]
