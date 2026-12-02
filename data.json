@@ -1337,5 +1337,21 @@
     "moon_illumination": "58% illuminated",
     "high_tide": "28.5 ft",
     "low_tide": "2.2 ft"
+  },
+  {
+    "timestamp": "2026-12-02T14:08:43.147828+00:00",
+    "date": "2026-12-02",
+    "high": "22\u00b0",
+    "low": "16\u00b0",
+    "condition": "Slight snow showers",
+    "weather_code": 85,
+    "sunrise": "9:48 AM",
+    "sunset": "3:49 PM",
+    "daylight": "6h 0m",
+    "sun_peak": "6.5\u00b0",
+    "moon_phase": "Last Quarter",
+    "moon_illumination": "47% illuminated",
+    "high_tide": "28.5 ft",
+    "low_tide": "3.8 ft"
   }
 ]
