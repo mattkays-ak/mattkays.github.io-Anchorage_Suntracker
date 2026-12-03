@@ -153,10 +153,6 @@ params = {
             weather_code = daily["weather_code"][0]
             condition = WEATHER_CODES.get(weather_code, "Cloudy")
 
-        weather_code = current.get("weather_code")
-        if weather_code is not None:
-            condition = WEATHER_CODES.get(weather_code, "Cloudy")
-
         if daily.get("sunrise") and daily["sunrise"][0]:
             sunrise_dt = datetime.fromisoformat(daily["sunrise"][0])
             sunrise_str = sunrise_dt.strftime("%I:%M %p").lstrip("0")
