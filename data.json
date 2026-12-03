@@ -1355,12 +1355,12 @@
     "low_tide": "3.8 ft"
   },
   {
-    "timestamp": "2026-12-03T18:29:18.179425+00:00",
+    "timestamp": "2026-12-03T20:38:03.360481+00:00",
     "date": "2026-12-03",
-    "high": "27\u00b0",
+    "high": "25\u00b0",
     "low": "22\u00b0",
-    "condition": "Slight snow showers",
-    "weather_code": 85,
+    "condition": "Heavy snow showers",
+    "weather_code": 86,
     "sunrise": "9:50 AM",
     "sunset": "3:48 PM",
     "daylight": "5h 57m",
