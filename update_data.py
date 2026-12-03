@@ -109,12 +109,18 @@ def fetch_anchorage_sun_and_weather():
     today_date = datetime.now(ZoneInfo(TIMEZONE)).strftime("%Y-%m-%d")
 
     url = "https://api.open-meteo.com/v1/forecast"
-    params = {
+params = {
         "latitude": LATITUDE,
         "longitude": LONGITUDE,
         "timezone": TIMEZONE,
-        "daily": ["temperature_2m_max", "temperature_2m_min", "sunrise", "sunset", "daylight_duration"],
-        "current": ["temperature_2m", "weather_code"],
+        "daily": [
+            "temperature_2m_max",
+            "temperature_2m_min",
+            "weather_code",
+            "sunrise",
+            "sunset",
+            "daylight_duration"
+        ],
         "temperature_unit": "fahrenheit",
         "forecast_days": 1
     }
