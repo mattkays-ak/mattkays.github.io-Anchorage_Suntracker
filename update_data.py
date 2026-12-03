@@ -140,7 +140,6 @@ params = {
         data = response.json()
 
         daily = data.get("daily", {})
-        current = data.get("current", {})
 
         if daily.get("time"):
             today_date = daily["time"][0]
@@ -149,6 +148,10 @@ params = {
             high_temp = f"{round(daily['temperature_2m_max'][0])}°"
         if daily.get("temperature_2m_min") and daily["temperature_2m_min"][0] is not None:
             low_temp = f"{round(daily['temperature_2m_min'][0])}°"
+
+        if daily.get("weather_code") and daily["weather_code"][0] is not None:
+            weather_code = daily["weather_code"][0]
+            condition = WEATHER_CODES.get(weather_code, "Cloudy")
 
         weather_code = current.get("weather_code")
         if weather_code is not None:
