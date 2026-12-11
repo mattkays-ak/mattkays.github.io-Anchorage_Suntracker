@@ -1465,5 +1465,21 @@
     "moon_illumination": "0% illuminated",
     "high_tide": "29.7 ft",
     "low_tide": "-0.9 ft"
+  },
+  {
+    "timestamp": "2026-12-11T07:03:12.788995+00:00",
+    "date": "2026-12-10",
+    "high": "13\u00b0",
+    "low": "8\u00b0",
+    "condition": "Fog",
+    "weather_code": 45,
+    "sunrise": "10:03 AM",
+    "sunset": "3:41 PM",
+    "daylight": "5h 38m",
+    "sun_peak": "5.7\u00b0",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": "1% illuminated",
+    "high_tide": "29.2 ft",
+    "low_tide": "-0.6 ft"
   }
 ]
