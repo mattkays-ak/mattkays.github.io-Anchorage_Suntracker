@@ -1513,5 +1513,21 @@
     "moon_illumination": "9% illuminated",
     "high_tide": "28.5 ft",
     "low_tide": "0.1 ft"
+  },
+  {
+    "timestamp": "2026-12-14T04:55:53.019587+00:00",
+    "date": "2026-12-13",
+    "high": "34\u00b0",
+    "low": "24\u00b0",
+    "condition": "Moderate snow",
+    "weather_code": 73,
+    "sunrise": "10:07 AM",
+    "sunset": "3:40 PM",
+    "daylight": "5h 32m",
+    "sun_peak": "5.5\u00b0",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": "16% illuminated",
+    "high_tide": "28.3 ft",
+    "low_tide": "0.5 ft"
   }
 ]
