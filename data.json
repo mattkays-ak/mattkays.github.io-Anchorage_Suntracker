@@ -1705,5 +1705,21 @@
     "moon_illumination": "99% illuminated",
     "high_tide": "32.3 ft",
     "low_tide": "-3.5 ft"
+  },
+  {
+    "timestamp": "2026-12-26T18:43:20.675740+00:00",
+    "date": "2026-12-26",
+    "high": "18\u00b0",
+    "low": "6\u00b0",
+    "condition": "Fog",
+    "weather_code": 45,
+    "sunrise": "10:16 AM",
+    "sunset": "3:44 PM",
+    "daylight": "5h 28m",
+    "sun_peak": "5.4\u00b0",
+    "moon_phase": "Waning Gibbous",
+    "moon_illumination": "95% illuminated",
+    "high_tide": "31.7 ft",
+    "low_tide": "-3.6 ft"
   }
 ]
