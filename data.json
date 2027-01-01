@@ -1801,5 +1801,21 @@
     "moon_illumination": "53% illuminated",
     "high_tide": "29.0 ft",
     "low_tide": "3.1 ft"
+  },
+  {
+    "timestamp": "2027-01-01T21:13:41.193288+00:00",
+    "date": "2027-01-01",
+    "high": "27\u00b0",
+    "low": "10\u00b0",
+    "condition": "Slight snow",
+    "weather_code": 71,
+    "sunrise": "10:14 AM",
+    "sunset": "3:52 PM",
+    "daylight": "5h 38m",
+    "sun_peak": "5.8\u00b0",
+    "moon_phase": "Last Quarter",
+    "moon_illumination": "42% illuminated",
+    "high_tide": "28.3 ft",
+    "low_tide": "2.9 ft"
   }
 ]
